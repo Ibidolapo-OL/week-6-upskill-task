@@ -7,20 +7,20 @@ const interns =[
      ];
 
      function calculateAverage(scores) {
-          if (scores.length===0); return 0
-          const sum= scores.reduce((total, score) => total + score, 0);
-          return (sum / scores.length);
-     }
+              if (scores.length === 0) return 0;
+                  const sum = scores.reduce((total, score) => total + score, 0);
+                      return sum / scores.length;
+                      }
 
-     console.log("GRADEBOOK RESULTS");
-     console.log("intern average scores:");
-     console.log("-------------------------");
+                      console.log("=== GRADEBOOK RESULTS ===");
+                      console.log("Intern Average Scores:");
+                      console.log("------------------------");
 
-     interns.forEach(intern=> {
-          const average =
-          calculateAverage(interns.scores);
-          console.log(intern= $[interns.Name] - 'Averagescores' [average.toFixed(1)]);
-     });
+                      interns.forEach(intern => {
+                          const average = calculateAverage(intern.scores);
+                              console.log(`Intern: ${intern.name} - Average Score: ${average.toFixed(1)}`);
+                              });
 
-     console.log("-------------------");
-     console.log("total interns:" + interns.length);
+                              console.log("------------------------");
+                              console.log("Total Interns: " + interns.length); 
+     
